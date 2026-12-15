@@ -5,10 +5,13 @@ university students. You post casual plans ("coffee at 3", "pickup soccer
 tonight"), see what others are doing, swipe through classmates who share your
 interests, and message the ones you connect with.
 
-This repo is the clickable **MVP** built for **BT 421 at Stevens Institute of
-Technology**. It runs entirely in the browser inside a simulated phone frame, so
-the whole product flow can be demoed without installing anything or standing up
-a backend.
+Campus Buddy was a **team project and our final for BT 421 at Stevens Institute
+of Technology**. The brief was to develop a business idea from scratch and
+present it to the class: the problem, the product, the business case, and how
+it would be built and secured. This repo is the clickable **MVP** we built for
+that presentation. It runs entirely in the browser inside a simulated phone
+frame, so the whole product flow can be demoed live without installing anything
+or standing up a backend.
 
 **Live demo:** [project-qbhrz.vercel.app](https://project-qbhrz.vercel.app)
 
@@ -124,8 +127,8 @@ flowchart LR
 
 ## From MVP to production
 
-The course deliverable also covered how Campus Buddy would run for real. In
-short:
+Alongside the demo, the final presentation covered how Campus Buddy would run
+for real. In short:
 
 **Architecture.** Keep the React client and put a stateless **Node.js + Express**
 REST API behind it, with **Socket.io** for live messages, presence and
